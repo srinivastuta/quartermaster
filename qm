@@ -39,8 +39,8 @@ ${BOLD}EXAMPLES${RESET}
   qm status                           # What's installed here?
 
 ${BOLD}WHAT GETS INSTALLED${RESET}
-  Kiro      → .kiro/ (18 agents, 18 skills, 16 steering files, 10 hooks, scripts)
-  Amazon Q  → .amazonq/ (18 agents, 16 rules, 18 skill-rules)
+  Kiro      → .kiro/ (18 agents, 23 skills, 16 steering files, 10 hooks, scripts)
+  Amazon Q  → .amazonq/ (18 agents, 16 rules, 23 skill-rules)
   Both      → AGENTS.md at project root
 
 EOF
